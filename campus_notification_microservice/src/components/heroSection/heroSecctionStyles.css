@@ -1,0 +1,39 @@
+
+.heroMain {
+    min-height: 90vh;
+    background: linear-gradient(135deg, #f8fafc, #eef2ff);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.heroText {
+    font-size: 72px;
+    line-height: 1.1;
+    max-width: 1000px;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 28px;
+    letter-spacing: -2px;
+}
+
+.phrase {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+@media screen and (max-width: 768px) {
+    .heroText {
+        font-size: 42px;
+        letter-spacing: -1px;
+    }
+
+    .heroMain {
+        padding: 40px 16px;
+    }
+}
